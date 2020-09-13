@@ -2,7 +2,7 @@ This is the associated wiki space.  I'm not sure how to use this yet. It would m
 
 Remember that it's entirely possible to use github's markup editor to directly edit the site files so _that's not_ something we need to use the wiki for!
 
-h1. Installing Jekyll locally on Ubuntu 20.04
+# Installing Jekyll locally on Ubuntu 20.04
 
     sudo apt install ruby      # jekyll is written in ruby
     sudo gem install bundler   # gem is ruby's "apt". bundler is for parsing "Gemfile"s belonging to projects (dependencies, versions, etc)
@@ -17,12 +17,12 @@ h1. Installing Jekyll locally on Ubuntu 20.04
 For what it's worth, I used the old https://docs.github.com/en/enterprise/2.14/user/articles/setting-up-your-github-pages-site-locally-with-jekyll - the instructions on what the Gemfile needs to contain got lost after that version.  // miol 
 
 
-h2. Keeping Jekyll up to date
+## Keeping Jekyll up to date
 
     cd clavister-docs/kb
     ./update-jekyll.sh    # basically just does "bundle update", which uses the Gemfile
 
-h2. Building/viewing the site
+## Building/viewing the site
 
     cd clavister-docs/kb
     # either:
