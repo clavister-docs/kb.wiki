@@ -29,4 +29,5 @@ For what it's worth, I used the old https://docs.github.com/en/enterprise/2.14/u
     ./build.sh            # just builds the html (goes into the _site) folder
     # OR (cooler & better):
     ./serve.sh            # autobuilds when needed and serves it up
+                          # REMEMBER: it won't catch changes to _config.yml, you have to ctrl+c and restart!
 
